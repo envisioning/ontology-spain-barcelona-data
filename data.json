@@ -1,7 +1,7 @@
 {
   "slug": "spain-barcelona",
   "repo_dir": "",
-  "registry_count": 1563,
+  "registry_count": 2016,
   "org": {
     "id": "org:spain-barcelona",
     "name": "City of Barcelona",
@@ -1874,10 +1874,10 @@
           "score": 0.772883
         },
         {
-          "tech_id": "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a",
-          "title": "Multimodal Emotion AI",
-          "summary": "Algorithms integrating facial, voice, body language, and biosignals for emotion interpretation",
-          "score": 0.726864
+          "tech_id": "tech:behavioral-sandbox-simulators-08f1057b-f6c1-4209-9c3d-692fdb5795eb",
+          "title": "Behavioral Sandbox Simulators",
+          "summary": "Virtual environments testing nudges and choice design on population behavior at scale",
+          "score": 0.66158
         }
       ]
     },
@@ -1900,6 +1900,18 @@
           "title": "Spatial Journalism",
           "summary": "Immersive news using volumetric video and spatial audio for embodied presence",
           "score": 0.711405
+        },
+        {
+          "tech_id": "tech:spatial-computing-headsets-18bf0753-e08e-4fe6-af0e-4902fec6e795",
+          "title": "Spatial Computing Headsets",
+          "summary": "Mixed reality headsets blending digital content with real-world environments for immersive storytelling",
+          "score": 0.716759
+        },
+        {
+          "tech_id": "tech:synthetic-media-detection-systems-459e8575-feed-43a8-b910-d192a5734f2d",
+          "title": "Synthetic Media Detection Systems",
+          "summary": "AI systems detecting synthetic media, facing an arms race with generation techniques",
+          "score": 0.655569
         }
       ]
     },
@@ -2018,7 +2030,26 @@
       "canonical_summary": "Virtual water networks simulating real-time flow, pressure, and failures",
       "collection_label": null,
       "metric1": 7,
-      "adjacent_neighbors": []
+      "adjacent_neighbors": [
+        {
+          "tech_id": "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46",
+          "title": "Network Digital Twin",
+          "summary": "Virtual replica of telecom infrastructure for real-time monitoring and predictive management",
+          "score": 0.84133
+        },
+        {
+          "tech_id": "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9",
+          "title": "Digital Twin Cities & Regions",
+          "summary": "Real-time virtual city replicas mirror physical infrastructure for planning and simulation",
+          "score": 0.805238
+        },
+        {
+          "tech_id": "tech:behavioral-digital-twins-2313459b-e911-4f62-9f8b-3b5ae8390c3b",
+          "title": "Behavioral Digital Twins",
+          "summary": "Dynamic models simulating individual/group behavior with real-time data",
+          "score": 0.748485
+        }
+      ]
     },
     {
       "tech_id": "tech:field-iot-sensor-networks-f478dc1e-e62f-49cd-b024-4af277e9bbb6",
@@ -2045,6 +2076,12 @@
           "title": "Autonomous Field Robots",
           "summary": "Robots for precision farming: harvesting, weeding, and crop monitoring",
           "score": 0.701202
+        },
+        {
+          "tech_id": "tech:ai-supply-chain-orchestration-43b75a10-199b-46be-9506-df072398b9d9",
+          "title": "AI Supply Chain Orchestration",
+          "summary": "AI systems autonomously coordinating logistics operations across supply chains",
+          "score": 0.64618
         }
       ]
     },
@@ -2105,40 +2142,6 @@
       ]
     },
     {
-      "tech_id": "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
-      "relevance": "medium",
-      "discovery_hop": "direct",
-      "org_context": "Pedestrian flow counters, meteorological stations (Fabra Observatory), and arterial vehicle counters across the metropolitan ring.",
-      "status": "active",
-      "posture": "invest",
-      "owner_node_id": "cap-crowd-mobility-telemetry",
-      "last_scanned_at": null,
-      "canonical_title": "Sensor Arrays",
-      "canonical_summary": "Multi-domain detection systems operating across electromagnetic and non-EM sensing modalities",
-      "collection_label": null,
-      "metric1": 5,
-      "adjacent_neighbors": [
-        {
-          "tech_id": "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d",
-          "title": "Remote Weapons System Disabling",
-          "summary": "Reported UAP capability to remotely disable aircraft avionics, weapons systems, and military electronics during encounte",
-          "score": 0.743649
-        },
-        {
-          "tech_id": "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983",
-          "title": "Cloaking",
-          "summary": "Reducing detection across optical, radar, infrared, and other electromagnetic sensing modes",
-          "score": 0.741486
-        },
-        {
-          "tech_id": "tech:directed-energy-paralysis-arrays-bd46c872-d905-426a-9fa7-e33611c01103",
-          "title": "Directed-Energy Paralysis Arrays",
-          "summary": "Non-lethal beam systems claimed to temporarily disrupt neuromuscular control in biological targets",
-          "score": 0.698864
-        }
-      ]
-    },
-    {
       "tech_id": "tech:smart-city-infrastructure-networks-7f8306b6-6cc1-43e5-9e8e-c902c20eaf1c",
       "relevance": "high",
       "discovery_hop": "direct",
@@ -2163,6 +2166,12 @@
           "title": "Digital Twin Cities & Regions",
           "summary": "Real-time virtual city replicas mirror physical infrastructure for planning and simulation",
           "score": 0.736813
+        },
+        {
+          "tech_id": "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52",
+          "title": "Digital Twin Water Networks",
+          "summary": "Virtual water networks simulating real-time flow, pressure, and failures",
+          "score": 0.728489
         }
       ]
     },
@@ -2546,9 +2555,7 @@
       "title": "June 2026 heatwave hits 41°C in Catalonia and triggers Procicat emergency alert for coastal nights",
       "summary": "Catalan Civil Protection kept the Procicat heat emergency alert active as western Catalonia hit 41°C and forecasters warned of intense nighttime heat along the Barcelona coast.",
       "observed_at": "2026-06-22",
-      "tech_ids": [
-        "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946"
-      ],
+      "tech_ids": [],
       "target_node_ids": [
         "ctx-mediterranean-warming-drought",
         "cust-vulnerable-heat-groups",
@@ -2848,8 +2855,7 @@
       "summary": "TMB urban bus ridership climbed 6.1% YoY to 19.799 million in September 2026 alongside a record 40.5 million metro rides, intensifying peak-hour strain on lines L1, L2, and L3.",
       "observed_at": "2026-11-12",
       "tech_ids": [
-        "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f",
-        "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946"
+        "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f"
       ],
       "target_node_ids": [
         "off-tmb-metro-bus-network",
@@ -3372,7 +3378,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-26T19:20:51.456Z",
+  "built_at": "2026-12-27T14:18:30.359Z",
   "implications": [
     {
       "id": "imp-001",
@@ -3659,7 +3665,6 @@
     {
       "id": "imp-019",
       "signal_id": "sig-20260622-heatwave-41c-catalonia",
-      "tech_id": "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946",
       "challenge_id": "chg-heat-crowd-mobility-strain",
       "target_node_ids": [
         "ctx-mediterranean-warming-drought",
@@ -3814,7 +3819,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:spain-barcelona",
-    "checked_at": "2026-12-26T19:20:51.371Z",
+    "checked_at": "2026-12-27T14:18:30.336Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -4130,113 +4135,6 @@
         }
       ]
     },
-    "tech:multimodal-emotion-ai-b53c1cb7-ba44-4c09-b01e-1fdf79b0b67a": {
-      "level": 7,
-      "explainer": "multimodal-emotion-ai",
-      "explainer_text": {
-        "headline": "Face, voice, body language and biosignals are fused into one reading of emotion.",
-        "caption": "Reading the channels together tackles ambiguity that single-channel or self-reporting methods struggle to capture."
-      },
-      "description": [
-        "Multimodal Emotion AI represents a sophisticated approach to understanding human emotional states by simultaneously analyzing multiple channels of affective expression. These algorithms integrate data from facial micro-expressions, vocal prosody, body language, and physiological signals, leveraging deep learning to fuse disparate data streams into coherent emotional assessments. The cross-cultural dimension is critical, requiring training datasets that encompass globally diverse populations to avoid cultural biases.",
-        "The primary challenge these systems address is the inherent ambiguity and complexity of human emotional expression, which traditional single-channel or self-reporting methods struggle to capture. This capability enables more responsive and empathetic interactions across various domains, from adaptive learning systems to automotive interfaces that detect driver stress. Recent research focuses on adaptive models for edge AI and cross-cultural robustness, enhancing practical deployment.",
-        "Current applications span call centers, therapeutic settings, and market research, with automotive manufacturers exploring integration into driver monitoring systems. As privacy concerns evolve, the technology is moving toward more consent-based, transparent implementations, ultimately enabling more emotionally intelligent interactions."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Mehrabian and Ferris measured how listeners infer attitude from facial expression and tone of voice together. The two channels contributed in a 3:2 ratio. This is an early report that affect is carried and decoded across combined nonverbal channels.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Albert_Mehrabian",
-            "title": "Albert Mehrabian"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1995",
-          "event": "Picard (MIT Media Lab) formulated affective computing, proposing models for computer recognition of human emotion and applications in learning, HCI and health.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://vismod.media.mit.edu/pub/tech-reports/TR-321-ABSTRACT.html",
-            "title": "TR#321: Affective Computing"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1998-04",
-          "event": "Chen, Huang, Miyasato and Nakatsu reported audio plus video emotion recognition, with higher rates than either modality alone, at IEEE FG 1998 in Nara.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://search.isc.ac/inventory/49/2861469.htm",
-            "title": "Multimodal human emotion/expression recognition (IEEE FG 1998 record)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2005",
-          "event": "Kapoor and Picard built a multi-sensor system that fuses face, posture and computer activity to classify interest in children solving an educational puzzle on a computer. Fusion gave over 86% accuracy, above any single modality. The page does not state whether the setting was a school.",
-          "confidence": "low",
-          "source": {
-            "url": "http://www.media.mit.edu/publications/multimodal-affect-recognition-in-learning-environments-2/",
-            "title": "Multimodal Affect Recognition in Learning Environments"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2009",
-          "event": "Arroyo, Cooper, Burleson, Woolf et al. ran a math tutor with four emotion sensors (face camera, posture chair, pressure mouse, skin-conductance bracelet) in two classroom experiments in real schools. Sensor data predicted over 60% of the variance in students' self-reported emotions.",
-          "confidence": "high",
-          "source": {
-            "url": "https://edweek.org/policy-politics/scholars-test-emotion-sensitive-tutoring-software/2009/12",
-            "title": "Scholars Test Emotion-Sensitive Tutoring Software"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2019-01",
-          "event": "Kia, with the MIT Media Lab Affective Computing group, showed the R.E.A.D. system at CES 2019. It reads driver emotion from facial expression, heart rate and electrodermal activity and adapts the cabin in real time. It ran in a mockup interior.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cleantechnica.com/2019/01/25/kia-r-e-a-d-s-your-moods-adapts-the-interior/",
-            "title": "Kia R.E.A.D.s Your Moods & Adapts The Interior"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-004"
-        },
-        {
-          "year": 2022,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-020"
-        },
-        {
-          "year": 2023,
-          "statement": "AI can now measure biomarkers that suggest a person’s emotional state, such as agitation, sadness, or giddiness.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Simulating Empathy and Emotion",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-327"
-        }
-      ]
-    },
     "tech:spatial-journalism-d65b695f-6a11-4a9e-a6e6-d59d4cf39810": {
       "level": 7,
       "explainer": "spatial-journalism",
@@ -4299,6 +4197,83 @@
             "url": "https://www.moguravr.com/nyt-model-ar/",
             "title": "NYT model AR (Ashley Graham volumetric AR)"
           }
+        }
+      ]
+    },
+    "tech:spatial-computing-headsets-18bf0753-e08e-4fe6-af0e-4902fec6e795": {
+      "level": 8,
+      "explainer": "spatial-computing-headsets",
+      "explainer_text": {
+        "headline": "The headset senses the room and draws digital objects into your view of it.",
+        "caption": "A virtual element can stay anchored to a real spot, so a story can use the furniture already in the room."
+      },
+      "description": [
+        "Spatial computing headsets merge digital content with physical spaces, transforming entertainment with immersive storytelling and interactive experiences. These devices use advanced sensors and displays to overlay computer-generated imagery onto the user's real-world view, enabling virtual elements to interact realistically with the environment. Unlike VR, they offer a passthrough view of the surroundings, allowing for seamless integration of digital and physical realms.",
+        "This technology addresses the long-standing industry challenge of creating deeply immersive entertainment accessible in homes. It empowers creators to anchor narratives to specific locations, turning any room into a venue for unique experiences like virtual concerts or interactive games that incorporate physical furniture. This shifts the economics of premium content, reducing reliance on dedicated venues and enabling new distribution models.",
+        "Early adoption focuses on premium narratives and live events, with hybrid formats combining traditional and spatial elements. As display and processing technologies advance, photorealism is increasing, blurring the lines between physical and digital. Spatial computing headsets are positioned to become a significant platform for premium, interactive content, potentially rivaling traditional screens as production and distribution mature."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1968",
+          "event": "Ivan Sutherland and students built a head-tracked, partly see-through stereoscopic head-mounted display that overlaid computer graphics on the real room.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/The_Sword_of_Damocles_(virtual_reality)",
+            "title": "The Sword of Damocles (virtual reality)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1968",
+          "event": "The first fully functional integrated HMD system (display, head tracker, computer) was operational by the end of the 1960s.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/The_Sword_of_Damocles_(virtual_reality)",
+            "title": "The Sword of Damocles (virtual reality)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2015-01-21",
+          "event": "Microsoft showed working HoloLens mixed reality headset prototypes in press hands-on demos.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Microsoft_HoloLens",
+            "title": "Microsoft HoloLens"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-03-30",
+          "event": "Microsoft began shipping the $3,000 HoloLens Development Edition to developers.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.pcworld.com/article/420314/hololens-is-here-microsoft-begins-shipping-hardware-to-developers.html",
+            "title": "HoloLens is here: Microsoft begins shipping hardware to developers"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Head-mounted displays (HMDs), which offer more robust, immersive functionality than smart glasses but are too cumbersome and restrictive for casual use on the go, are more commonly worn in controlled workplace environments or for relatively stationary entertainment and gaming.",
+          "verdict": "renamed",
+          "about": {
+            "title": "HMDs, VR Headsets, and Smart Helmets",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-206"
+        },
+        {
+          "year": 2024,
+          "statement": "While early virtual reality headsets offered consumers an escapist diversion, the technology is maturing, and developers are now targeting more pragmatic industries and experiences.",
+          "verdict": null,
+          "about": {
+            "title": "Headsets",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-131"
         }
       ]
     },
@@ -4804,6 +4779,123 @@
         }
       ]
     },
+    "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46": {
+      "level": 8,
+      "explainer": "network-digital-twin",
+      "explainer_text": {
+        "headline": "A live virtual copy of a telecom network tests a change before the real network gets it.",
+        "caption": "Operators can predict a failure and try fixes in simulation, without putting production traffic at risk."
+      },
+      "description": [
+        "Network Digital Twin technology creates a comprehensive virtual replica of physical telecom infrastructure, mirroring real-world conditions in real-time. It ingests continuous data from sensors and network elements to maintain an accurate representation of network state, traffic patterns, and component health. Advanced modeling captures static topology and dynamic behaviors, providing a risk-free environment for simulating proposed changes before production deployment. Machine learning analyzes historical data for predictive maintenance, preventing outages and optimizing traffic routing for maximum throughput and minimal latency.",
+        "This capability is crucial for managing the exponential complexity of modern networks, especially with the demands of 5G and beyond. It enables automated remediation workflows, significantly reducing the mean time to resolution for network incidents. Early deployments by major telecommunications carriers and cloud service providers demonstrate measurable improvements in network reliability and reductions in unplanned downtime.",
+        "The technology aligns with trends toward autonomous network operations, where AI-driven systems handle routine optimization and troubleshooting. As networks densify with edge computing and IoT connectivity expands, the digital twin approach offers a scalable framework for maintaining operational visibility and control, supporting the transition to software-defined networking architectures."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2019-06-30",
+          "event": "Dong, She, Hardjawana and Li submit a paper that uses a digital twin of a 5G mobile edge computing network to train a deep network offline and track changes in the real network. Simulation results show lower energy use.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/1907.01523v1",
+            "title": "Deep Learning for Hybrid 5G Services in Mobile Edge Computing Systems: Learn from a Digital Twin"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2021-09-15",
+          "event": "TM Forum Catalyst led by China Mobile with AsiaInfo, Huawei and SI-TECH demonstrates a digital twin network that simulates provisioning, tunes configuration and then applies it to the physical network (sports-broadcast SLA scenario).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://inform.tmforum.org/research-and-analysis/proofs-of-concept/enabling-new-data-driven-5g-services-through-a-digital-network-twin/",
+            "title": "Enabling new data-driven 5G services through a digital network twin"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023-05-15",
+          "event": "China Mobile Henan and Zhejiang apply a digital twin network in their core networks, and China Mobile Guangdong with Huawei builds a vehicle-service twin, in a TM Forum Catalyst with Vodafone, ZTE and others.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://inform.tmforum.org/research-and-analysis/proofs-of-concept/digital-twin-network-operations-can-ease-the-burden-of-oam-in-the-5g-era/",
+            "title": "Digital twin network operations can ease the burden of OAM in the 5G era"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2023-11-10",
+          "event": "China Mobile Fujian and ZTE deploy a service-container-level digital twin network across all of Fujian province, covering more than 10 million subscribers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.zte.com.cn/global/about/news/china-mobile-and-zte-deploy-the-industrys-first-service-container-level-digital-twin-network.html",
+            "title": "China Mobile and ZTE deploy the industry's first service container level digital twin network"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2017,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
+        },
+        {
+          "year": 2018,
+          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
+        },
+        {
+          "year": 2020,
+          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
+        },
+        {
+          "year": 2021,
+          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
+          "verdict": "faded",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
+        },
+        {
+          "year": 2021,
+          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Digital Twin",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
+        }
+      ]
+    },
     "tech:ar-urban-planning-28548c53-b47e-48e3-86cb-8f16dd7a69eb": {
       "level": 5,
       "explainer": "ar-urban-planning",
@@ -5195,120 +5287,70 @@
         }
       ]
     },
-    "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46": {
-      "level": 8,
-      "explainer": "network-digital-twin",
+    "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
+      "level": 7,
+      "explainer": "digital-twin-water-networks",
       "explainer_text": {
-        "headline": "A live virtual copy of a telecom network tests a change before the real network gets it.",
-        "caption": "Operators can predict a failure and try fixes in simulation, without putting production traffic at risk."
+        "headline": "A virtual copy of the water network, fed by live sensors, can flag trouble before a pipe bursts.",
+        "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
       },
       "description": [
-        "Network Digital Twin technology creates a comprehensive virtual replica of physical telecom infrastructure, mirroring real-world conditions in real-time. It ingests continuous data from sensors and network elements to maintain an accurate representation of network state, traffic patterns, and component health. Advanced modeling captures static topology and dynamic behaviors, providing a risk-free environment for simulating proposed changes before production deployment. Machine learning analyzes historical data for predictive maintenance, preventing outages and optimizing traffic routing for maximum throughput and minimal latency.",
-        "This capability is crucial for managing the exponential complexity of modern networks, especially with the demands of 5G and beyond. It enables automated remediation workflows, significantly reducing the mean time to resolution for network incidents. Early deployments by major telecommunications carriers and cloud service providers demonstrate measurable improvements in network reliability and reductions in unplanned downtime.",
-        "The technology aligns with trends toward autonomous network operations, where AI-driven systems handle routine optimization and troubleshooting. As networks densify with edge computing and IoT connectivity expands, the digital twin approach offers a scalable framework for maintaining operational visibility and control, supporting the transition to software-defined networking architectures."
+        "Digital twin water networks create precise virtual replicas of physical water distribution systems by integrating advanced hydraulic modeling software with real-time data from IoT sensors. These sensors continuously monitor parameters like flow rates, pressure levels, and water quality, feeding information into computational models that mirror the actual network's behavior. This allows operators to visualize system performance and identify anomalies that signal impending failures, such as unusual pressure fluctuations that precede pipe bursts.",
+        "The primary benefit is shifting water utilities from reactive to predictive operational models. Early warning capabilities enable maintenance teams to address issues before they escalate into costly emergencies or service disruptions. Digital twins also facilitate \"what-if\" scenario testing for proposed changes and optimize pressure management, reducing leakage and energy consumption. This data-driven approach supports more efficient resource allocation and infrastructure investment prioritization.",
+        "Several water utilities are deploying these systems, often starting with pilot programs before expanding. Adoption is driven by aging infrastructure, climate variability, and the need for water conservation. As sensor costs decline and computational capabilities improve, digital twin water networks are becoming integral to smart city infrastructure for holistic resource management and sustainability."
       ],
       "history": [
         {
           "level": 3,
-          "reached_on": "2019-06-30",
-          "event": "Dong, She, Hardjawana and Li submit a paper that uses a digital twin of a 5G mobile edge computing network to train a deep network offline and track changes in the real network. Simulation results show lower energy use.",
+          "reached_on": "1984",
+          "event": "Bargiela's Durham thesis builds an on-line state estimator and leakage detection for water distribution networks, and tests them on simulated 34-node and 25-node networks.",
           "confidence": "medium",
           "source": {
-            "url": "https://arxiv.org/abs/1907.01523v1",
-            "title": "Deep Learning for Hybrid 5G Services in Mobile Edge Computing Systems: Learn from a Digital Twin"
+            "url": "https://etheses.durham.ac.uk/id/eprint/7496/",
+            "title": "On-line monitoring of water distribution networks"
           }
         },
         {
           "level": 6,
-          "reached_on": "2021-09-15",
-          "event": "TM Forum Catalyst led by China Mobile with AsiaInfo, Huawei and SI-TECH demonstrates a digital twin network that simulates provisioning, tunes configuration and then applies it to the physical network (sports-broadcast SLA scenario).",
+          "reached_on": "1997",
+          "event": "SEDIF and Générale des Eaux put CME phase II into service in the Paris-suburb control centre. It links SCADA to a hydraulic and water-quality simulator, and on-line simulations run in parallel to the real network to detect anomalies. The network serves about 4 million people.",
           "confidence": "medium",
           "source": {
-            "url": "https://inform.tmforum.org/research-and-analysis/proofs-of-concept/enabling-new-data-driven-5g-services-through-a-digital-network-twin/",
-            "title": "Enabling new data-driven 5G services through a digital network twin"
+            "url": "https://doi.org/10.1051/lhb/1999027",
+            "title": "Le centre des mouvements de l'eau (CME), simulateur du comportement hydraulique et qualité du réseau du Syndicat des Eaux d'Ile de France (La Houille Blanche, 1999)"
           }
         },
         {
           "level": 7,
-          "reached_on": "2023-05-15",
-          "event": "China Mobile Henan and Zhejiang apply a digital twin network in their core networks, and China Mobile Guangdong with Huawei builds a vehicle-service twin, in a TM Forum Catalyst with Vodafone, ZTE and others.",
+          "reached_on": "2009",
+          "event": "Global Omnium (Valencia) has used a real-time hydraulic digital twin of its main distribution network in daily operations since 2009. It takes about 20,000 readings a day and forecasts 24 hours ahead.",
           "confidence": "medium",
           "source": {
-            "url": "https://inform.tmforum.org/research-and-analysis/proofs-of-concept/digital-twin-network-operations-can-ease-the-burden-of-oam-in-the-5g-era/",
-            "title": "Digital twin network operations can ease the burden of OAM in the 5G era"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2023-11-10",
-          "event": "China Mobile Fujian and ZTE deploy a service-container-level digital twin network across all of Fujian province, covering more than 10 million subscribers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.zte.com.cn/global/about/news/china-mobile-and-zte-deploy-the-industrys-first-service-container-level-digital-twin-network.html",
-            "title": "China Mobile and ZTE deploy the industry's first service container level digital twin network"
+            "url": "https://www.idrica.com/case-studies/digital-twin-valencia/",
+            "title": "Global Omnium saves over 1 bn gallons of water a year thanks to GoAigua's Digital Twin"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2017,
-          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-009"
-        },
-        {
-          "year": 2018,
-          "statement": "Digital Twin: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-013"
-        },
-        {
-          "year": 2020,
-          "statement": "That scale may not happen in the next 18 to 24 months, but the digital twins trend will evolve and grow for years to come.",
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
           "verdict": "faded",
           "about": {
-            "title": "Digital Twin",
+            "title": "City-Scale Digital Twins",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2020-003"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
         },
         {
-          "year": 2021,
-          "statement": "As leaders thread technology through all aspects of the business, the valuable troves of data generated are being used to build massive networks of intelligent digital twins.",
-          "verdict": "faded",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/accenture-tech-vision-2021-002"
-        },
-        {
-          "year": 2021,
-          "statement": "Digital twins are virtual representations of real-world environments, products, or assets for a variety of purposes.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Digital Twin",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-010"
-        },
-        {
-          "year": 2025,
-          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
           "verdict": null,
           "about": {
-            "title": "Digital Twin Predictive Planning",
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
         }
       ]
     },
@@ -5476,130 +5518,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-655"
-        }
-      ]
-    },
-    "tech:green-road-0406bcc1-d94f-4cf0-b99c-1df959f616de": {
-      "level": 8,
-      "explainer": "green-road",
-      "explainer_text": {
-        "headline": "The road guides rainwater into storage instead of letting it pool beside it.",
-        "caption": "This lowers waterlogging risk, and the captured water can recharge groundwater and irrigate crops."
-      },
-      "description": [
-        "Green Roads integrate water management directly into road design, transforming infrastructure into multifunctional assets for capturing, storing, and distributing water. This approach mitigates flooding by directing rainwater to catchment areas, reducing strain on urban drainage systems and lowering waterlogging risks. It also combats drought by storing captured water for irrigation, supporting local agriculture and food security.",
-        "This technology addresses the growing challenges of increased precipitation and aging infrastructure in urban areas. Simple adaptations, like specialized crossbars or converted gravel pits, enable roads to function as water management tools. By incorporating natural water processes, Green Roads contribute to urban cooling and reduce the urban heat island effect, promoting healthier living environments. They align with broader green infrastructure initiatives like Sponge Cities, promoting decentralized water management.",
-        "As urban populations expand and climate change intensifies, the scalability and adaptability of Green Roads make them a vital component of resilient and sustainable urban planning. Prototypes are currently being tested and refined in operational environments, demonstrating their practical application and effectiveness in real-world scenarios."
-      ],
-      "history": [
-        {
-          "level": 5,
-          "reached_on": "1995",
-          "event": "Musyoka Muindu's farmer-built system that captures runoff from a nearby road, developed since 1993 in Kyethani, Mwingi District, was reported in a survey of positive experiences in Kenya's drylands.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikiversity.org/wiki/Stormwater_harvesting_and_management/Surface_water/Road_runoff_harvesting",
-            "title": "Stormwater harvesting and management/Surface water/Road runoff harvesting"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2006",
-          "event": "Handbook 'Water from Roads' shows road runoff diverted into working structures, such as an earth dam at Salama on the Nairobi-Mombasa highway and a pond fed by the Kanziku road in Kitui.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.slideshare.net/slideshow/water-from-roads/10134904",
-            "title": "Water from Roads"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2015",
-          "event": "Tigray, Ethiopia applied Green Roads measures (trenches, ponds, floodwater spreaders directing road runoff to fields) in its annual mass mobilization for land restoration.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://e360.yale.edu/features/green-roads",
-            "title": "Green Roads"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
-        }
-      ]
-    },
-    "tech:urban-irrigation-c4c1244c-0345-4f6a-b3dc-4f8dd5dae19f": {
-      "level": 8,
-      "explainer": "urban-irrigation",
-      "explainer_text": {
-        "headline": "Water sprayed on hot pavement evaporates and takes heat away with it.",
-        "caption": "Sensors time the spray to heat events, and evaporative cooling can lower local temperatures by several degrees."
-      },
-      "description": [
-        "Urban irrigation uses smart, sensor-controlled sprinkler and misting systems across parks, rooftops, roads and building facades. Modern systems integrate IoT, sensors and cloud platforms to monitor and manage irrigation in real time. They use weather data, temperature sensors and soil moisture monitors to optimize water application. Advanced systems can activate during heat events or before predicted rainfall in response to real-time conditions. The approach extends traditional agricultural irrigation techniques to city environments.",
-        "Irrigation cools surfaces through evaporative cooling, and road sprinklers lower the temperature of asphalt surfaces. On rooftops, irrigation creates cooler microclimates via vegetation that absorbs heat. Urban irrigation can reduce local temperatures by several degrees. This addresses the urban heat island effect, where cities are significantly warmer than their surroundings. Cities also face higher temperatures and more frequent, intense rainfall due to climate change. Irrigation suppresses dust, which improves air quality by reducing particulates. It also maintains vegetation that provides additional cooling and air quality benefits. Applications include supporting urban agriculture and green infrastructure.",
-        "Cities worldwide are deploying urban irrigation systems as part of climate adaptation strategies. As of October 2025, the technology was at TRL 7 and commercially deployed in various cities. Challenges include water availability and cost, water quality, waste and maintenance."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1910-07-12",
-          "event": "US patent 964,464 (filed 1909, granted 1910) by W. A. Crawford-Frost describes a device that sprinkles water on a building roof to lower the building temperature by evaporation and reuses the runoff for lawn sprinkling. It is a design for an application. The patent shows no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US964464",
-            "title": "US964464A - House-cooling and lawn-sprinkling device"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1998",
-          "event": "PWRI researchers ran lysimeter experiments on water retention in porous pavement and showed that watering lowers paved surface temperature by latent heat.",
-          "confidence": "low",
-          "source": {
-            "url": "https://studio.m-anage.com/ams/nov98/abstracts/77.htm",
-            "title": "14B.2: Cooling Effect of Watering on Paved Road and Retention in Porous Pavement"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1998",
-          "event": "Field test of road watering in Nagaoka City on about 500 m of the snow-melting pipe network, with a watered and an unwatered site compared.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://studio.m-anage.com/ams/nov98/abstracts/77.htm",
-            "title": "14B.2: Cooling Effect of Watering on Paved Road and Retention in Porous Pavement"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2022",
-          "event": "SIMPaCT pilot of IoT sensor-driven smart irrigation for cooling and water savings at Bicentennial Park, Sydney Olympic Park, with the Park Authority and partners.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.uts.edu.au/case-studies/sydney-olympic-park-pilot-irrigation-system",
-            "title": "Sydney Olympic Park pilot irrigation system"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
         }
       ]
     },
@@ -5774,31 +5692,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
-        }
-      ]
-    },
-    "tech:closed-loop-water-recycling-systems-98efcbf1-dc4e-411f-8795-b75dd7f937e6": {
-      "level": 7,
-      "explainer": "closed-loop-water-recycling-systems",
-      "explainer_text": {
-        "headline": "Membranes clean used process water so it goes back to work, again and again.",
-        "caption": "Ultrafiltration and reverse osmosis help these circuits recover over 90% of process water, which cuts the need for fresh intake."
-      },
-      "description": [
-        "Industrial water circuits that recover and reuse over 90% of process water are fundamentally altering water management in mining and heavy industry. These systems integrate advanced treatment technologies like ultrafiltration and reverse osmosis to create continuous water loops, significantly reducing the need for freshwater intake. Real-time monitoring and automated adjustments ensure recycled water quality meets operational demands, from ore processing to dust suppression.",
-        "The increasing scarcity of water, coupled with stricter regulations and community concerns, makes traditional linear water systems unsustainable. Closed-loop systems decouple production from freshwater availability, mitigating risks associated with discharge permits and water price volatility. This technology is crucial for extending mine life in water-stressed regions and securing social license to operate.",
-        "Deployments in regions like the Atacama Desert and Australia's interior demonstrate significant freshwater consumption reductions of 60-85%. These systems are vital for copper and lithium extraction, where complex wastewater streams are common. Integration with emerging technologies for brine concentration and metal recovery further enhances their value, shifting them from an environmental measure to an operational necessity."
-      ],
-      "history": [
-        {
-          "level": 7,
-          "reached_on": "2004",
-          "event": "eMalahleni pilot plant (4.5 m3/h, UF plus RO with precipitation) treated mine water at operating South African coal mines.",
-          "confidence": "low",
-          "source": {
-            "url": "https://mineclosure.gtk.fi/emalahleni-water-treatment-plant/",
-            "title": "eMalahleni water treatment plant"
-          }
         }
       ]
     },
@@ -6068,73 +5961,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        }
-      ]
-    },
-    "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
-      "level": 7,
-      "explainer": "digital-twin-water-networks",
-      "explainer_text": {
-        "headline": "A virtual copy of the water network, fed by live sensors, can flag trouble before a pipe bursts.",
-        "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
-      },
-      "description": [
-        "Digital twin water networks create precise virtual replicas of physical water distribution systems by integrating advanced hydraulic modeling software with real-time data from IoT sensors. These sensors continuously monitor parameters like flow rates, pressure levels, and water quality, feeding information into computational models that mirror the actual network's behavior. This allows operators to visualize system performance and identify anomalies that signal impending failures, such as unusual pressure fluctuations that precede pipe bursts.",
-        "The primary benefit is shifting water utilities from reactive to predictive operational models. Early warning capabilities enable maintenance teams to address issues before they escalate into costly emergencies or service disruptions. Digital twins also facilitate \"what-if\" scenario testing for proposed changes and optimize pressure management, reducing leakage and energy consumption. This data-driven approach supports more efficient resource allocation and infrastructure investment prioritization.",
-        "Several water utilities are deploying these systems, often starting with pilot programs before expanding. Adoption is driven by aging infrastructure, climate variability, and the need for water conservation. As sensor costs decline and computational capabilities improve, digital twin water networks are becoming integral to smart city infrastructure for holistic resource management and sustainability."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1984",
-          "event": "Bargiela's Durham thesis builds an on-line state estimator and leakage detection for water distribution networks, and tests them on simulated 34-node and 25-node networks.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://etheses.durham.ac.uk/id/eprint/7496/",
-            "title": "On-line monitoring of water distribution networks"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1997",
-          "event": "SEDIF and Générale des Eaux put CME phase II into service in the Paris-suburb control centre. It links SCADA to a hydraulic and water-quality simulator, and on-line simulations run in parallel to the real network to detect anomalies. The network serves about 4 million people.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://doi.org/10.1051/lhb/1999027",
-            "title": "Le centre des mouvements de l'eau (CME), simulateur du comportement hydraulique et qualité du réseau du Syndicat des Eaux d'Ile de France (La Houille Blanche, 1999)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2009",
-          "event": "Global Omnium (Valencia) has used a real-time hydraulic digital twin of its main distribution network in daily operations since 2009. It takes about 20,000 readings a day and forecasts 24 hours ahead.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.idrica.com/case-studies/digital-twin-valencia/",
-            "title": "Global Omnium saves over 1 bn gallons of water a year thanks to GoAigua's Digital Twin"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
         }
       ]
     },
@@ -6601,83 +6427,6 @@
         }
       ]
     },
-    "tech:sponge-city-6a538679-f3d1-46ee-af55-c6c344401826": {
-      "level": 8,
-      "explainer": "sponge-city",
-      "explainer_text": {
-        "headline": "A sponge city soaks up rain where it lands, instead of sending it all straight to the drains.",
-        "caption": "Water is filtered and stored for release or reuse, which eases flooding, although an extreme storm can still saturate the system."
-      },
-      "description": [
-        "Sponge City design transforms urban areas into permeable landscapes capable of naturally absorbing, purifying, and storing rainwater. Key components include green roofs, permeable pavements, constructed wetlands, rain gardens, and expanded urban greenery. These elements work in concert to capture rainfall, filter pollutants, and retain water, which can then be released or reused, mitigating the impact of heavy precipitation.",
-        "This approach directly addresses the limitations of traditional urban drainage systems, which are often overwhelmed by impervious surfaces, leading to frequent and damaging floods. By reducing the strain on conventional infrastructure, Sponge Cities enhance urban resilience against both excessive water during wet periods and water scarcity during droughts. Furthermore, the integration of green infrastructure promotes biodiversity, increases green spaces, and improves the overall quality of life for residents.",
-        "As of late 2026, Sponge City strategies are experiencing expanding adoption, supported by national and regional policies. However, challenges remain. These measures can become saturated during extreme storm events, and prolonged standing water may create conditions conducive to mosquito breeding, necessitating careful planning and maintenance."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1990",
-          "event": "Prince George's County, Maryland began the Low Impact Development approach as an alternative to conventional stormwater practice, starting with bioretention.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Low-impact_development_(U.S._and_Canada)",
-            "title": "Low-impact development (U.S. and Canada)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2002-12",
-          "event": "Seattle Public Utilities' 2nd Avenue SEA Street pilot (bioswales, trees and shrubs in place of curbs and gutters) was monitored in a real street: 99% cut in potential surface runoff, no runoff recorded since December 2002.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.fema.gov/node/452570",
-            "title": "2nd Avenue SEA Street, Seattle, Washington"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2015-04",
-          "event": "China selected the first 16 pilot sponge cities, which built and ran sponge measures in real urban areas under the finance, housing and water ministries.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mdpi.com/2073-4441/9/9/594",
-            "title": "Sponge city program review (Water 2017, 9, 594)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2016-09",
-          "event": "Guyuan city signed a sponge city PPP agreement with a consortium led by Beijing Capital for a 44 km2 project; this is a commercial contract for sponge city construction.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.infrapppworld.com/update/beijing-capitals-first-sponge-city-ppp-project-signs-contract-and-breaks-ground",
-            "title": "Beijing Capital's first Sponge City PPP project signs contract and breaks ground"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, sensor networks, and nature-based solutions to manage stormwater and reduce flood risks in the face of climate change.",
-          "verdict": null,
-          "about": {
-            "title": "Water Resilience & Flood Management",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-371"
-        }
-      ]
-    },
     "tech:urban-digital-twins-32f363e7-6078-4c77-bacb-aa34112f5d7e": {
       "level": 7,
       "explainer": "urban-digital-twins",
@@ -6892,8 +6641,6 @@
         }
       ]
     },
-    "tech:remote-weapons-system-disabling-81c9632c-ea11-4b32-ac91-aae22600b42d": {},
-    "tech:cloaking-e2cb3b89-3fcb-49da-97f6-fd18835e9983": {},
     "tech:urban-digital-twin-platforms-636fd484-5433-4a50-894b-cad8cf1e8750": {
       "level": 7,
       "explainer": "urban-digital-twins",
@@ -7041,6 +6788,266 @@
         }
       ]
     },
-    "tech:sensor-arrays-3f66b9eb-d084-40b0-9b0d-609925122946": {}
+    "tech:closed-loop-water-recycling-systems-98efcbf1-dc4e-411f-8795-b75dd7f937e6": {
+      "level": 7,
+      "explainer": "closed-loop-water-recycling-systems",
+      "explainer_text": {
+        "headline": "Membranes clean used process water so it goes back to work, again and again.",
+        "caption": "Ultrafiltration and reverse osmosis help these circuits recover over 90% of process water, which cuts the need for fresh intake."
+      },
+      "description": [
+        "Industrial water circuits that recover and reuse over 90% of process water are fundamentally altering water management in mining and heavy industry. These systems integrate advanced treatment technologies like ultrafiltration and reverse osmosis to create continuous water loops, significantly reducing the need for freshwater intake. Real-time monitoring and automated adjustments ensure recycled water quality meets operational demands, from ore processing to dust suppression.",
+        "The increasing scarcity of water, coupled with stricter regulations and community concerns, makes traditional linear water systems unsustainable. Closed-loop systems decouple production from freshwater availability, mitigating risks associated with discharge permits and water price volatility. This technology is crucial for extending mine life in water-stressed regions and securing social license to operate.",
+        "Deployments in regions like the Atacama Desert and Australia's interior demonstrate significant freshwater consumption reductions of 60-85%. These systems are vital for copper and lithium extraction, where complex wastewater streams are common. Integration with emerging technologies for brine concentration and metal recovery further enhances their value, shifting them from an environmental measure to an operational necessity."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "2004",
+          "event": "eMalahleni pilot plant (4.5 m3/h, UF plus RO with precipitation) treated mine water at operating South African coal mines.",
+          "confidence": "low",
+          "source": {
+            "url": "https://mineclosure.gtk.fi/emalahleni-water-treatment-plant/",
+            "title": "eMalahleni water treatment plant"
+          }
+        }
+      ]
+    },
+    "tech:sponge-city-6a538679-f3d1-46ee-af55-c6c344401826": {
+      "level": 8,
+      "explainer": "sponge-city",
+      "explainer_text": {
+        "headline": "A sponge city soaks up rain where it lands, instead of sending it all straight to the drains.",
+        "caption": "Water is filtered and stored for release or reuse, which eases flooding, although an extreme storm can still saturate the system."
+      },
+      "description": [
+        "Sponge City design transforms urban areas into permeable landscapes capable of naturally absorbing, purifying, and storing rainwater. Key components include green roofs, permeable pavements, constructed wetlands, rain gardens, and expanded urban greenery. These elements work in concert to capture rainfall, filter pollutants, and retain water, which can then be released or reused, mitigating the impact of heavy precipitation.",
+        "This approach directly addresses the limitations of traditional urban drainage systems, which are often overwhelmed by impervious surfaces, leading to frequent and damaging floods. By reducing the strain on conventional infrastructure, Sponge Cities enhance urban resilience against both excessive water during wet periods and water scarcity during droughts. Furthermore, the integration of green infrastructure promotes biodiversity, increases green spaces, and improves the overall quality of life for residents.",
+        "As of late 2026, Sponge City strategies are experiencing expanding adoption, supported by national and regional policies. However, challenges remain. These measures can become saturated during extreme storm events, and prolonged standing water may create conditions conducive to mosquito breeding, necessitating careful planning and maintenance."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1990",
+          "event": "Prince George's County, Maryland began the Low Impact Development approach as an alternative to conventional stormwater practice, starting with bioretention.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Low-impact_development_(U.S._and_Canada)",
+            "title": "Low-impact development (U.S. and Canada)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2002-12",
+          "event": "Seattle Public Utilities' 2nd Avenue SEA Street pilot (bioswales, trees and shrubs in place of curbs and gutters) was monitored in a real street: 99% cut in potential surface runoff, no runoff recorded since December 2002.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.fema.gov/node/452570",
+            "title": "2nd Avenue SEA Street, Seattle, Washington"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2015-04",
+          "event": "China selected the first 16 pilot sponge cities, which built and ran sponge measures in real urban areas under the finance, housing and water ministries.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mdpi.com/2073-4441/9/9/594",
+            "title": "Sponge city program review (Water 2017, 9, 594)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2016-09",
+          "event": "Guyuan city signed a sponge city PPP agreement with a consortium led by Beijing Capital for a 44 km2 project; this is a commercial contract for sponge city construction.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.infrapppworld.com/update/beijing-capitals-first-sponge-city-ppp-project-signs-contract-and-breaks-ground",
+            "title": "Beijing Capital's first Sponge City PPP project signs contract and breaks ground"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
+          "verdict": null,
+          "about": {
+            "title": "Cooling & Green Infrastructure",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
+        },
+        {
+          "year": 2025,
+          "statement": "Cities are deploying AI, sensor networks, and nature-based solutions to manage stormwater and reduce flood risks in the face of climate change.",
+          "verdict": null,
+          "about": {
+            "title": "Water Resilience & Flood Management",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-371"
+        }
+      ]
+    },
+    "tech:behavioral-digital-twins-2313459b-e911-4f62-9f8b-3b5ae8390c3b": {
+      "level": 3,
+      "explainer": "behavioral-digital-twins",
+      "explainer_text": {
+        "headline": "A behavioral twin learns from live data, then tries a change on virtual people first.",
+        "caption": "Planners can explore how routines might shift before they commit significant resources."
+      },
+      "description": [
+        "Behavioral Digital Twins are sophisticated models that simulate individual or group behavior patterns using real-time data streams. They integrate data analytics, machine learning, and simulation to create evolving virtual representations of how people act, interact, and move. Unlike static demographic models, these systems continuously ingest behavioral data from various sources, such as location traces, social media, and transit usage, to capture nuanced routines, preferences, and social dynamics. Advanced algorithms identify patterns in human activity, translating raw data into predictive models that can simulate responses to environmental or situational changes.",
+        "The primary value lies in predicting the impact of interventions before significant resource commitment. This enables urban planners, policymakers, and service designers to test scenarios virtually, evaluating potential outcomes of changes to transit, public spaces, or cultural events. This is particularly useful for culture-aware service design, ensuring solutions align with specific community norms and routines. Early implementations are seen in smart city initiatives and corporate labs, exploring applications from retail optimization to public health interventions.",
+        "As privacy concerns grow, federated learning and differential privacy are becoming crucial for data handling. Future integration with AR and generative AI could enhance human-centered design. However, ethical considerations regarding consent, representation, and bias mitigation remain significant challenges."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2008-06",
+          "event": "González, Hidalgo and Barabási report from 100,000 mobile-phone users that individual human trajectories are highly regular and return to a few places, a basic principle for modelling individual movement behavior.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://arxiv.org/abs/0806.1256",
+            "title": "Understanding individual human mobility patterns"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2009-04",
+          "event": "Eagle and Pentland build per-person behavior models (eigenbehaviors) from 9 months of phone data of 100 people. They predict the rest of a day's behavior with 79% accuracy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://dspace.mit.edu/handle/1721.1/49446",
+            "title": "Eigenbehaviors: Identifying Structure in Routine"
+          }
+        }
+      ]
+    },
+    "tech:green-road-0406bcc1-d94f-4cf0-b99c-1df959f616de": {
+      "level": 8,
+      "explainer": "green-road",
+      "explainer_text": {
+        "headline": "The road guides rainwater into storage instead of letting it pool beside it.",
+        "caption": "This lowers waterlogging risk, and the captured water can recharge groundwater and irrigate crops."
+      },
+      "description": [
+        "Green Roads integrate water management directly into road design, transforming infrastructure into multifunctional assets for capturing, storing, and distributing water. This approach mitigates flooding by directing rainwater to catchment areas, reducing strain on urban drainage systems and lowering waterlogging risks. It also combats drought by storing captured water for irrigation, supporting local agriculture and food security.",
+        "This technology addresses the growing challenges of increased precipitation and aging infrastructure in urban areas. Simple adaptations, like specialized crossbars or converted gravel pits, enable roads to function as water management tools. By incorporating natural water processes, Green Roads contribute to urban cooling and reduce the urban heat island effect, promoting healthier living environments. They align with broader green infrastructure initiatives like Sponge Cities, promoting decentralized water management.",
+        "As urban populations expand and climate change intensifies, the scalability and adaptability of Green Roads make them a vital component of resilient and sustainable urban planning. Prototypes are currently being tested and refined in operational environments, demonstrating their practical application and effectiveness in real-world scenarios."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "1995",
+          "event": "Musyoka Muindu's farmer-built system that captures runoff from a nearby road, developed since 1993 in Kyethani, Mwingi District, was reported in a survey of positive experiences in Kenya's drylands.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikiversity.org/wiki/Stormwater_harvesting_and_management/Surface_water/Road_runoff_harvesting",
+            "title": "Stormwater harvesting and management/Surface water/Road runoff harvesting"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2006",
+          "event": "Handbook 'Water from Roads' shows road runoff diverted into working structures, such as an earth dam at Salama on the Nairobi-Mombasa highway and a pond fed by the Kanziku road in Kitui.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.slideshare.net/slideshow/water-from-roads/10134904",
+            "title": "Water from Roads"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2015",
+          "event": "Tigray, Ethiopia applied Green Roads measures (trenches, ponds, floodwater spreaders directing road runoff to fields) in its annual mass mobilization for land restoration.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://e360.yale.edu/features/green-roads",
+            "title": "Green Roads"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
+          "verdict": null,
+          "about": {
+            "title": "Cooling & Green Infrastructure",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
+        }
+      ]
+    },
+    "tech:urban-irrigation-c4c1244c-0345-4f6a-b3dc-4f8dd5dae19f": {
+      "level": 8,
+      "explainer": "urban-irrigation",
+      "explainer_text": {
+        "headline": "Water sprayed on hot pavement evaporates and takes heat away with it.",
+        "caption": "Sensors time the spray to heat events, and evaporative cooling can lower local temperatures by several degrees."
+      },
+      "description": [
+        "Urban irrigation uses smart, sensor-controlled sprinkler and misting systems across parks, rooftops, roads and building facades. Modern systems integrate IoT, sensors and cloud platforms to monitor and manage irrigation in real time. They use weather data, temperature sensors and soil moisture monitors to optimize water application. Advanced systems can activate during heat events or before predicted rainfall in response to real-time conditions. The approach extends traditional agricultural irrigation techniques to city environments.",
+        "Irrigation cools surfaces through evaporative cooling, and road sprinklers lower the temperature of asphalt surfaces. On rooftops, irrigation creates cooler microclimates via vegetation that absorbs heat. Urban irrigation can reduce local temperatures by several degrees. This addresses the urban heat island effect, where cities are significantly warmer than their surroundings. Cities also face higher temperatures and more frequent, intense rainfall due to climate change. Irrigation suppresses dust, which improves air quality by reducing particulates. It also maintains vegetation that provides additional cooling and air quality benefits. Applications include supporting urban agriculture and green infrastructure.",
+        "Cities worldwide are deploying urban irrigation systems as part of climate adaptation strategies. As of October 2025, the technology was at TRL 7 and commercially deployed in various cities. Challenges include water availability and cost, water quality, waste and maintenance."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1910-07-12",
+          "event": "US patent 964,464 (filed 1909, granted 1910) by W. A. Crawford-Frost describes a device that sprinkles water on a building roof to lower the building temperature by evaporation and reuses the runoff for lawn sprinkling. It is a design for an application. The patent shows no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US964464",
+            "title": "US964464A - House-cooling and lawn-sprinkling device"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1998",
+          "event": "PWRI researchers ran lysimeter experiments on water retention in porous pavement and showed that watering lowers paved surface temperature by latent heat.",
+          "confidence": "low",
+          "source": {
+            "url": "https://studio.m-anage.com/ams/nov98/abstracts/77.htm",
+            "title": "14B.2: Cooling Effect of Watering on Paved Road and Retention in Porous Pavement"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1998",
+          "event": "Field test of road watering in Nagaoka City on about 500 m of the snow-melting pipe network, with a watered and an unwatered site compared.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://studio.m-anage.com/ams/nov98/abstracts/77.htm",
+            "title": "14B.2: Cooling Effect of Watering on Paved Road and Retention in Porous Pavement"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2022",
+          "event": "SIMPaCT pilot of IoT sensor-driven smart irrigation for cooling and water savings at Bicentennial Park, Sydney Olympic Park, with the Park Authority and partners.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.uts.edu.au/case-studies/sydney-olympic-park-pilot-irrigation-system",
+            "title": "Sydney Olympic Park pilot irrigation system"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
+          "verdict": null,
+          "about": {
+            "title": "Cooling & Green Infrastructure",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
+        }
+      ]
+    }
   }
 }
