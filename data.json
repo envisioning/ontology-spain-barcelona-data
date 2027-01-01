@@ -2008,7 +2008,7 @@
       "canonical_title": "Digital Twin Water Networks",
       "canonical_summary": "Virtual water networks simulating real-time flow, pressure, and failures",
       "collection_label": null,
-      "metric1": 7,
+      "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:network-digital-twin-d86087a2-6d06-42c8-9bc4-35fa1cc29e46",
@@ -2042,7 +2042,7 @@
       "canonical_title": "Grid-Interactive Efficient Buildings",
       "canonical_summary": "Buildings actively manage energy use and storage for grid stability",
       "collection_label": null,
-      "metric1": 7,
+      "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:smart-retrofit-platforms-20f53faa-8004-4b7e-8950-15989efc646c",
@@ -3277,7 +3277,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-30T23:06:38.188Z",
+  "built_at": "2026-12-31T09:55:44.506Z",
   "implications": [
     {
       "id": "imp-001",
@@ -3290,7 +3290,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Barcelona's water planning must account for uneven supply river storage, with Susqueda and Sau on the Ter below year-earlier levels and La Baells on the Llobregat above.",
-      "belief_delta": "Previously assumed Catalonia remained locked in acute drought emergency; readings of 30 December 2026 show high levels at Susqueda and La Baells, though Sau is lower.",
+      "belief_delta": "Readings of 30 December 2026 show high levels at Susqueda and La Baells, though Sau is lower.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3306,7 +3306,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Escalating the <12h cruise surcharge directly prices out low-spend transit calls while steering Port de Barcelona toward higher-value homeport turnaround itineraries.",
-      "belief_delta": "Previously assumed municipal cruise fees would remain modest revenue add-ons; final approval of the escalating <12h surcharge turns fiscal policy into an active deterrent against transit calls.",
+      "belief_delta": "Final approval of the escalating <12h surcharge turns fiscal policy into an active deterrent against transit calls.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3322,7 +3322,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Through the planned public consortium, the City Council will have to settle how Carrer de Mallorca residents affected by the Glory Façade staircase are rehoused and compensated.",
-      "belief_delta": "Previously assumed the Sagrada Família Glory Façade dispute would remain deadlocked in ad-hoc bilateral talks; a planned formal public consortium would institutionalize rehousing and compensation.",
+      "belief_delta": "A planned formal public consortium would institutionalize rehousing and compensation.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3338,7 +3338,7 @@
       ],
       "direction": "threat",
       "impact_summary": "With 54% of new tense-zone leases exceeding legal caps by nearly €100/month, statutory rent controls will fail to restore affordability unless Incasòl registries trigger automated fines.",
-      "belief_delta": "Previously assumed Catalonia's tense-zone rent cap was broadly containing new lease prices; IDRA's 54% non-compliance audit reveals that statutory caps fail without automated registry enforcement.",
+      "belief_delta": "IDRA's 54% non-compliance audit reveals that statutory caps fail without automated registry enforcement.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3354,7 +3354,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Projected €8.5B regional losses (€6.296B in Barcelona province) by 2030 turn urban cooling and water security from environmental programs into core macroeconomic risk management.",
-      "belief_delta": "Previously assumed urban heat and drought were managed primarily as municipal public-health risks; €8.5B in projected 2030 losses reframes climate adaptation as a core regional fiscal risk.",
+      "belief_delta": "€8.5B in projected 2030 losses reframes climate adaptation as a core regional fiscal risk.",
       "time_horizon": "3-5y",
       "confidence": "high",
       "status": "accepted"
@@ -3369,7 +3369,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Planned climate shelters and reclaimed water use in 36 metropolitan municipalities would extend Barcelona's heat and drought measures across a wider area where an estimated 500,000 residents live in particularly vulnerable places.",
-      "belief_delta": "Previously assumed climate shelters and water reuse were fragmented by municipal borders; plans across all 36 metropolitan municipalities could extend adaptation beyond those borders, in an area where an estimated 500,000 residents live in particularly vulnerable places.",
+      "belief_delta": "All 36 metropolitan municipalities plan climate shelters and reclaimed water together, in an area where an estimated 500,000 residents live in particularly vulnerable places.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3385,7 +3385,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Consolidating OPS build-operate-maintain under one concessionaire accelerates berth electrification ahead of mandatory 2030 EU FuelEU Maritime shore-power rules.",
-      "belief_delta": "Previously assumed berth-by-berth shore power upgrades would lag behind EU timelines; tendering a single OPS concessionaire accelerates port-wide electrification ahead of 2030 mandates.",
+      "belief_delta": "Tendering a single OPS concessionaire accelerates port-wide electrification ahead of 2030 mandates.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3400,7 +3400,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Barcelona's commuters still rely on a Rodalies service whose transfer to Catalan management is unfinished, and a change in Spain's government could affect the pending joint venture for that service.",
-      "belief_delta": "Previously assumed Rodalies rail upgrades and El Prat expansion were decoupled funding tracks; they still appear separate, since a government change could affect the Rodalies joint venture while the airport expansion seems secure.",
+      "belief_delta": "The Rodalies transfer and the airport expansion still look like separate projects. A change of government could affect the first, and the second seems secure.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -3415,7 +3415,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Record 40.5M monthly metro rides and 6.1% bus growth push core lines L1–L3 toward peak-hour saturation, heightening resident friction with tourist transit flows.",
-      "belief_delta": "Previously assumed post-pandemic transit growth had plateaued; a record 40.5M monthly metro rides confirms core lines L1–L3 are hitting peak-hour capacity limits.",
+      "belief_delta": "The metro carried a record 40.5 million rides in September 2026, which adds pressure at peak hours on L1, L2 and L3.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3431,7 +3431,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Removing ~4,000 Airbnb listings in one year demonstrates that active scraping and sealing can shrink unlicensed supply ahead of the November 2028 cliff edge.",
-      "belief_delta": "Previously assumed unlicensed tourist flats could not be purged before the 2028 cliff; removing ~4,000 Airbnb listings in one year proves active scraping and sealing measurably shrinks supply.",
+      "belief_delta": "About 4,000 Airbnb listings disappeared in one year, while the city closed illegal flats.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3447,7 +3447,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Committing €104.5M to replace Terminal C and demolish Terminals A and B locks in Barcelona's first binding structural cap on daily simultaneous cruise berths.",
-      "belief_delta": "Previously assumed Port de Barcelona's 7-to-5 cruise consolidation was an aspirational pact; committing €104.5M to rebuild Terminal C locks in a binding physical berth cap.",
+      "belief_delta": "The port puts €104.5 million into a new Terminal C, part of the plan to go from seven cruise terminals to five.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -3463,7 +3463,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Closing Terminal C on November 1, 2026 transitions the 7-to-5 cruise consolidation from policy pact to irreversible physical demolition on Moll Adossat.",
-      "belief_delta": "Previously assumed cruise terminal reduction might slip past 2026; physically closing Terminal C on November 1 makes Moll Adossat consolidation irreversible.",
+      "belief_delta": "Terminal C closed on 1 November 2026, so the plan for fewer cruise terminals is now being carried out.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -3711,7 +3711,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:spain-barcelona",
-    "checked_at": "2026-12-30T23:06:38.124Z",
+    "checked_at": "2026-12-31T09:55:44.450Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -3890,6 +3890,8 @@
         "caption": "The home stays anchored while it rises and falls with the water, one way for cities to adapt to flood risk and rising seas."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots: 46 floating homes.",
+        "No record yet: Fiction, Dependencies.",
         "A floating home rests on a base that holds its weight on water, such as a pontoon platform or a set of steel drums. Anchors or guide posts keep it in position while the water level changes. The house above is often built from ordinary materials such as timber and steel.",
         "Floating homes give cities a way to live with floods and rising seas, using waterfront space where a fixed house would be at risk. The limit comes from movement: utility lines and shore connections must cope with a house that shifts with the water."
       ],
@@ -3976,6 +3978,8 @@
         "caption": "With spatial audio, a distant event can feel present instead of staying behind a flat screen."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Arrays of cameras capture people and places from many angles, and software combines the views into volumetric video, a moving three-dimensional recording. Spatial audio places each sound in its direction within that space. In a headset, viewers can turn, step closer and walk around what was recorded.",
         "The format is meant to make a distant event, such as a humanitarian crisis or an environmental disaster, feel present rather than framed on a flat screen. The recordings can also serve as three-dimensional archives of places and events."
       ],
@@ -4050,6 +4054,8 @@
         "caption": "A virtual element can stay anchored to a real spot, so a story can use the furniture already in the room."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "A spatial computing headset senses the room and shows it to the wearer through passthrough, a view of the physical surroundings. It draws computer-generated objects over that view. These virtual elements can stay anchored to real spots and respond to the space around them.",
         "The headsets serve immersive stories, games and virtual concerts that turn an ordinary room into the venue. Unlike virtual reality, which replaces the surroundings, they let a story use the furniture and space that are already there."
       ],
@@ -4146,6 +4152,8 @@
         "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors, cameras, connected vehicles, mobile devices and transit systems feed the twin with readings on traffic and movement. Data fusion combines these streams into one continuously updated model of the network. Predictive algorithms and machine learning then forecast traffic patterns, find likely bottlenecks and model how an incident spreads from one road to others.",
         "Transport authorities use the model to try a new signal timing or road layout virtually and to plan responses to major events. Unlike traffic management that reacts after congestion forms, it lets operators act on a predicted problem."
       ],
@@ -4232,6 +4240,8 @@
         "caption": "People heading in similar directions share a ride, even where scattered trips would mean awkward transfers on fixed routes."
       },
       "description": [
+        "It works in real use, and it is the standard choice in the United States.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A demand-responsive service takes trip requests, typically through a mobile app, and gives each rider a pickup time and a virtual stop. Routing software weighs requests, vehicle locations and traffic, then adjusts each vehicle's path as demand changes. People heading in similar directions share a vehicle.",
         "This kind of transit serves suburban, rural and off-peak travel, where scattered starting points and destinations would force awkward transfers between fixed routes."
       ],
@@ -4286,6 +4296,8 @@
         "caption": "AI reads LiDAR, radar, cameras and GPS to steer, though service today is limited to pilots and early deployments in places such as campuses and airports."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Barriers, Dependencies.",
         "Each autonomous bus or shuttle senses its surroundings with LiDAR, radar and cameras, and uses GPS to locate itself. AI software reads these signals and steers the vehicle along its route. It can run in a dedicated bus corridor or share the road with other traffic.",
         "The aim is to run service without a driver in each vehicle. That makes smaller shuttles, more frequent trips and longer operating hours easier to offer. Mixed traffic is the hard case, because the software must cope with road users who behave unpredictably."
       ],
@@ -4362,6 +4374,8 @@
         "caption": "Piloted at archaeological sites, this kind of remote visit can widen access and help preserve fragile places."
       },
       "description": [
+        "A full prototype has been shown to work.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Virtual visits reach a headset as 360° video or as a digital replica of the site, built with photogrammetry and laser scanning. In a telepresence visit, the person instead controls a robot at the destination, looking around and moving through the place. Spatial audio and haptic feedback can add sound and touch.",
         "The purpose is to open museums, heritage sites and natural parks to people who do not travel there. It can also spare fragile places some of the wear that visitors cause."
       ],
@@ -4428,6 +4442,8 @@
         "caption": "Travel teams can reroute a trip as a threat develops, without waiting for an infrequent government advisory."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A tourism risk intelligence platform collects feeds such as disease surveillance, satellite weather, crime figures and transport disruptions. Language processing reads news, social media and official advisories in many languages. Machine learning links related risk factors and rates the threat at each location, which a mapping system places geographically.",
         "Travel teams use the ratings to reroute trips, start evacuations or warn travelers nearby. Unlike an occasional government advisory, the assessment changes as a threat develops."
       ],
@@ -4462,38 +4478,20 @@
         "caption": "Travelers with disabilities get support from research to real-time navigation, with more independence."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "The assistant keeps records of features such as entrance widths, elevators, tactile paving, audio signals and quiet spaces. These come from traveler reports, venue details and live sensors, and computer vision can analyze physical spaces. Software matches the records to a traveler's stated needs and answers questions in everyday language. When something such as an elevator fails, it sends an alert and suggests another route.",
         "Such assistants support a journey from early research to finding the way on site. Unlike general travel guides, they aim to say whether a particular place or route suits a particular person."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "2010-12",
-          "event": "Simon Darcy (UTS) surveyed 566 people with disabilities. He found that the type of disability and the level of support needs determine which accessibility criteria and information formats a traveler needs. This is the principle behind detailed, personalized accessibility information.",
-          "confidence": "low",
-          "source": {
-            "url": "https://opus.lib.uts.edu.au/handle/10453/13991",
-            "title": "Inherent complexity: Disability, accessible tourism and accommodation information preferences"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2011-03",
-          "event": "Buhalis and Michopoulou drew on 16 focus groups to propose ICT with profiling and personalisation. With it, travelers with disabilities state their needs and destinations give matching accessibility information. The paper is a design study with no system test.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://staffprofiles.bournemouth.ac.uk/display/journal-article/15141",
-            "title": "Information-enabled tourism destination marketing: Addressing the accessibility market"
-          }
-        },
-        {
           "level": 3,
-          "reached_on": "2014-10",
-          "event": "UW Makeability Lab presented Tohme at UIST 2014. It combines crowdsourcing, computer vision and machine learning to find curb ramps in Google Street View scenes (1,086 scenes, four cities). The CV part alone found 67% of curb ramps.",
+          "reached_on": "2002",
+          "event": "Beale and Briggs reported MAGUS, a GIS tool that helps wheelchair users plan routes around urban barriers. It drew on wheelchair users' knowledge of those barriers, and the project applied and tested it in Northampton, UK.",
           "confidence": "medium",
           "source": {
-            "url": "https://makeabilitylab.cs.washington.edu/media/publications/Hara_TohmeDetectingCurbRampsInGoogleStreetViewUsingCrowdsourcingComputerVisionAndMachineLearning_UIST2014.pdf",
-            "title": "Tohme: Detecting Curb Ramps in Google Street View Using Crowdsourcing, Computer Vision, and Machine Learning"
+            "url": "https://dl.gi.de/items/75b78fd4-ef26-4522-a567-f46d37e5202e/full",
+            "title": "A GIS-based Route Mapping Tool for Disabled Access in Urban Environments"
           }
         },
         {
@@ -4548,6 +4546,8 @@
         "caption": "Operators can predict a failure and try fixes in simulation, without putting production traffic at risk."
       },
       "description": [
+        "It works in real use, and early adopters use it.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The digital twin takes in data from sensors and network equipment to track traffic and the health of components. Its models capture both how the parts are connected and how they behave over time. Machine learning studies past data to predict failures and suggest better routes for traffic.",
         "Operators use it to try a proposed change in simulation before touching the real network, so a mistake there does not cause an outage. It also supports maintenance ahead of failures and automated repair of faults."
       ],
@@ -4674,6 +4674,8 @@
         "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The city's twin takes in data from connected sensors, traffic cameras, utilities, weather stations and digital maps. Software processes these layers continuously, so changes on the streets show up in the model. Planners use it to spot patterns, test ideas and predict what follows.",
         "City officials can try a new transport route, an emergency plan or a building project in the model before changing anything on the ground. It also gives separate departments a shared picture and supports study of long-term environmental effects."
       ],
@@ -4780,6 +4782,9 @@
         "caption": "Planners can explore how routines might shift before they commit significant resources."
       },
       "description": [
+        "A proof of concept works in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A behavioral digital twin takes in streams such as location traces, social media activity and transit use. Machine learning finds routines, preferences and social patterns in this data. The resulting virtual population is then run in a simulation to estimate how people respond when their surroundings or circumstances change.",
         "Planners and service designers use it to try a change to transit, public space or a cultural event on the model before committing resources. Unlike a static demographic profile, the twin changes as the behavior it copies changes."
       ],
@@ -4824,6 +4829,9 @@
         "caption": "Early deployments show 15-30% energy reductions and improved occupant comfort."
       },
       "description": [
+        "A proof of concept works in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Wireless sensors in a retrofit kit measure temperature, occupancy and air quality. Computers on site and cloud software analyze the readings. Actuators on the heating, ventilation and lighting systems then change setpoints, match ventilation to demand and adjust equipment schedules.",
         "The kits are for cutting energy use and improving comfort in buildings that would be costly or wasteful to replace. They rely on standard, pre-tested control methods instead of custom engineering for each site. Better control changes how old equipment runs, but leaves the equipment itself in place."
       ],
@@ -4890,6 +4898,8 @@
         "caption": "Food has less distance to travel and building greywater can help feed the plants, though high initial costs still slow adoption."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Hydroponic and aeroponic systems in building-integrated agriculture deliver water and nutrients to plant roots without soil. Sensors and tailored lighting control growing conditions. When linked to the building, the farm can use its waste heat, harvested rainwater and greywater.",
         "The aim is to grow crops such as leafy greens and herbs inside cities, with shorter transport and less water than conventional farming. Its limit is energy, since indoor vertical farming needs much of it to replace natural growing conditions."
       ],
@@ -5006,6 +5016,8 @@
         "caption": "Storage and flexible demand can absorb swings in renewable output and help keep the city grid balanced."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors and smart meters across the grid send readings to an AI system that analyzes them in real time. Machine learning models forecast demand and use weather data to predict solar and wind output. The system then directs energy flows and sets when storage charges or discharges.",
         "Such a grid is meant to stay stable while solar and wind output swings. Instead of treating each resource separately, it coordinates storage and flexible demand to absorb surges and cover shortfalls."
       ],
@@ -5072,6 +5084,9 @@
         "caption": "Its scale, massing and fit with the surroundings can be judged on the spot, before it is built."
       },
       "description": [
+        "It works in realistic test conditions, and commercial use is at an early stage.",
+        "Too early: Cost, Rules.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "A phone, tablet or headset films the site and draws a three-dimensional model of the proposal over the live view. Computer vision and satellite positioning anchor the model to real coordinates. As the viewer walks around, the virtual structure stays in place among the real streets and buildings.",
         "Planners and residents use it to judge the scale, massing and fit of a project before construction. Unlike blueprints or renderings, it needs no skill in reading drawings, which helps more people comment on a design and spot conflicts early."
       ],
@@ -5368,6 +5383,8 @@
         "caption": "Teams can explore more design options and see their trade-offs before anything is built."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Dependencies.",
         "Planners enter constraints and goals, such as density, sunlight hours, building heights, green space and walking distance to transit. Machine learning models trained on existing urban environments work with parametric rules and optimization algorithms to arrange roads, land uses and buildings. The system returns many candidate layouts that can be compared.",
         "Design teams use it to explore far more options than they could draw by hand, and to catch costly flaws before construction. Visualizing the trade-offs between layouts also gives residents something concrete to discuss."
       ],
@@ -5444,6 +5461,9 @@
         "caption": "Operators get measurable engagement, which helps them show community value beyond physical amenities."
       },
       "description": [
+        "Its parts work together in the lab.",
+        "Too early: Cost, Rules, Adoption.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "The platform brings an event calendar, interest groups and message channels into one app. Property managers post announcements, organize activities and collect feedback through it. Some versions use algorithms to suggest which residents might connect, and add game-like rewards to encourage them to take part.",
         "Its job is to reduce isolation in dense housing by giving neighbors a reason and a place to meet. Operators also get a measure of how many residents take part, beyond what physical amenities show."
       ],
@@ -5490,6 +5510,8 @@
         "caption": "Teams can focus on the critical exceptions, which speeds up resolution and reduces costly delays."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Barriers, Adoption, Fiction, Dependencies.",
         "A control tower collects data from transport, warehouse and business software, and from sensors on the goods and vehicles. It combines these feeds into one picture across carriers and modes of transport. Using past data and outside factors, it predicts arrival times and marks shipments that are likely to be disrupted.",
         "Logistics teams use the flags to act on exceptions before a delay spreads, for example by rerouting a shipment or moving inventory. This replaces checking separate systems one by one and reacting after something has gone wrong."
       ],
@@ -5544,6 +5566,8 @@
         "caption": "Shippers get instant quotes, and smart contracts automate booking, payment and documents."
       },
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "A freight marketplace pools the loads that shippers post with the capacity that carriers offer. Its algorithm pairs them by route, timing and cargo details, and quotes a rate that follows supply and demand. Smart contracts, which are programs that carry out agreed terms, then automate booking, payment and documents.",
         "The job is to find capacity and show prices quickly, without a traditional broker arranging each shipment. Smaller carriers can reach more customers this way and spend less effort on paperwork."
       ],
@@ -5608,6 +5632,8 @@
         "caption": "Software coordinates storage, transport and picking around the clock, though current sites often keep a small crew for exceptions and maintenance."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Automated storage and retrieval systems hold goods in dense racks and fetch them on request. Autonomous mobile robots carry the goods between stations, using sensors and maps of the building to navigate, and robotic arms pick individual items. AI software coordinates these machines and adjusts their tasks as live data about orders and inventory arrives.",
         "Such a site, often called a dark warehouse, is meant to fill orders around the clock and fit more stock into less floor space. Goods travel to the picking point, so nobody has to walk the aisles to collect them."
       ],
@@ -5694,6 +5720,8 @@
         "caption": "This lowers waterlogging risk, and the captured water can recharge groundwater and irrigate crops."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Crossbars and similar shaping of the road steer rain off the surface toward ditches, retention ponds or old gravel pits beside it. There the water is held for later use or soaks into the soil and refills groundwater.",
         "Green roads are meant to reduce flooding and waterlogging while saving water for dry periods. Unlike a road that only drains water away, they can supply irrigation for nearby fields."
       ],
@@ -5760,6 +5788,8 @@
         "caption": "Sensors time the spray to heat events, and evaporative cooling can lower local temperatures by several degrees."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors in the irrigation network track temperature and soil moisture, and a controller combines these readings with weather data. It releases water through sprinklers, misters or drip lines, for example during a heat event. As water evaporates from pavement, soil or plants, it carries heat away.",
         "Cities use water this way to ease the urban heat island, their extra warmth compared with surrounding land, and to keep vegetation alive. The limit is water itself: the cooling depends on a steady supply of suitable quality."
       ],
@@ -5836,6 +5866,8 @@
         "caption": "Utilities can pinpoint leaks in their existing networks and lose less treated water."
       },
       "description": [
+        "It works in real use, and it is in mainstream use in the United States: 24% of large US drinking water utilities.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Acoustic sensors fixed to pipes record sound, and a trained model separates the noise of a leak from other noise. Other methods analyze readings from sensors across the network, or search satellite radar images for moisture from leaking pipes. The software flags suspect places, and crews check them on the ground.",
         "Utilities use it to find leaks that never reach the surface, so they can repair them and lose less treated water. Pipe size, material and surrounding soil change the signals, so a method does not perform equally well everywhere."
       ],
@@ -5890,6 +5922,8 @@
         "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
         "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
       ],
@@ -6011,6 +6045,8 @@
     "tech:crowd-flow-monitoring-5d7e6c4c-cf68-5e5e-adeb-382cc7454472": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
         "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
       ]
@@ -6023,6 +6059,8 @@
         "caption": "If the site is damaged or destroyed, the digital record survives and can still be studied from far away."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Barriers, Fiction, Dependencies.",
         "Capture teams scan a site or object with high-resolution 3D scanners or LiDAR, which measures distance with laser pulses. Photogrammetry adds shape and texture from overlapping photographs, and software builds these into an immersive model. Spectral imaging can reveal details the eye misses, while repeated captures document change over time.",
         "The models preserve a record that survives if the original is damaged or destroyed by conflict, extreme weather or development. They also let people study or tour fragile and inaccessible places from far away, as a complement to physical conservation."
       ],
@@ -6097,6 +6135,8 @@
         "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Cameras, sensors and vehicle location data show which stretches of curb are occupied. Computer vision detects and classifies vehicles, while machine learning predicts demand. The platform then sets the use or price of each space, takes reservations through mobile apps and alerts enforcement officers to violations.",
         "The aim is to reduce double parking, blocked bike lanes and other conflicts at the roadside. Painted zones and fixed signs keep the same rules, whereas a digital curb can favor loading, passenger pickup or vehicle charging at different times."
       ],
@@ -6163,6 +6203,8 @@
         "caption": "Planners can spot a likely bottleneck, test redirecting visitors in the model and then act ahead of the crowd."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "The twin joins a 3D model of a city or region with data from sensors, mobile devices and social media. Mapping software, computer vision and machine learning turn these inputs into a view of visitor movements, infrastructure use and environmental conditions. Planners then change something in the model, such as an attraction's opening hours, and simulate the effect.",
         "It is meant to help destination managers spot bottlenecks and spread visitors more evenly. A plan to redirect people can be tried on the replica before it reaches the streets."
       ],
@@ -6222,13 +6264,15 @@
       ]
     },
     "tech:digital-twin-water-networks-af5c91ff-da6f-438e-be50-615884ef8f52": {
-      "level": 7,
+      "level": 8,
       "explainer": "digital-twin-water-networks",
       "explainer_text": {
         "headline": "A virtual copy of the water network, fed by live sensors, can flag trouble before a pipe bursts.",
         "caption": "Maintenance teams can act before a fault becomes a costly emergency or a service disruption."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors in the pipe network measure flow, pressure and water quality and feed the readings into a hydraulic model. The model mirrors how the real network behaves and gives operators one view of the whole system. Unusual patterns, such as pressure swings that can precede a burst pipe, point to developing faults.",
         "Water utilities can use the twin to repair problems early instead of reacting after a failure. Operators can also try proposed changes on the model first and adjust pressure to reduce leaks and energy use."
       ],
@@ -6282,6 +6326,16 @@
             "url": "https://www.idrica.com/case-studies/digital-twin-valencia/",
             "title": "Global Omnium saves over 1 bn gallons of water a year thanks to GoAigua's Digital Twin"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "2011",
+          "event": "Innovyze introduces IWLive, a commercial product for water distribution control rooms that runs hydraulic simulations fed by SCADA telemetry and warns operators of predicted network problems.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.wateronline.com/doc/innovyze-launches-new-product-and-new-name-0001",
+            "title": "Innovyze Launches New Product And New Name At Asia Pacific Conference"
+          }
         }
       ],
       "forecasts": [
@@ -6308,13 +6362,15 @@
       ]
     },
     "tech:grid-interactive-efficient-buildings-80eb2130-2010-4f7e-bcbf-f684e7236939": {
-      "level": 7,
+      "level": 8,
       "explainer": "grid-interactive-efficient-buildings",
       "explainer_text": {
         "headline": "A control platform decides when a building uses, stores or cuts electricity, based on what the grid signals.",
         "caption": "Consumption shifts to off-peak hours, which helps flatten the demand curve."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "A control platform coordinates heating and cooling, batteries, vehicle chargers, water heaters and other flexible loads. It receives price signals or automated demand response requests from the utility. In response, it might cool rooms ahead of a peak, discharge stored energy or delay charging until power is plentiful.",
         "These buildings help flatten demand peaks and absorb variable solar and wind power, whereas an ordinary building draws electricity whenever its occupants and equipment call for it. Owners can also offer this flexibility to the grid as a paid service."
       ],
@@ -6358,6 +6414,16 @@
             "url": "https://www.osti.gov/biblio/5841593",
             "title": "An experiment in real time pricing for control of electric thermal storage systems"
           }
+        },
+        {
+          "level": 8,
+          "reached_on": "1996-09-16",
+          "event": "Gulf Power signed an agreement to buy a two-way Advanced Energy Management system from Scientific-Atlanta, which was to install it so that home heating, cooling and water heating respond automatically to time-of-use and critical prices.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sec.gov/Archives/edgar/data/1372664/000119312507000742/dex101.htm",
+            "title": "Advanced Energy Management Agreement, dated September 16, 1996"
+          }
         }
       ],
       "forecasts": [
@@ -6386,6 +6452,8 @@
     "tech:large-scale-seawater-reverse-osmosis-desalination-f796aea4-f5e3-4e9c-bfaf-84b424509145": {
       "level": 9,
       "description": [
+        "It is fully proven, and it is the standard choice: 70% of global installed desalination capacity.",
+        "No record yet: Dependencies.",
         "A plant draws in seawater and filters out solids and organisms. High-pressure pumps drive it through many membrane modules, against the natural direction of osmosis. Fresh water passes through and is treated before supply, while salt stays behind in concentrated brine. Energy recovery devices transfer pressure from the brine back into the process for reuse.",
         "These plants supply drinking water from the sea using less energy than methods that evaporate it. The limit comes from separation itself: pumping against osmosis takes a large, continuous energy supply, and the rejected salt leaves as brine that can harm marine life."
       ],
@@ -6462,6 +6530,8 @@
         "caption": "Planners get documented feedback that can surface concerns early, though digital access and representative input remain challenges."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A participation platform puts planning documents online as interactive maps or 3D models, often built on geographic information systems. Residents explore a proposal, then respond through surveys, comments or discussion features. Planners receive these contributions as a documented record of community priorities. Some versions link to a digital twin of the city to show effects on traffic, sunlight or green space.",
         "These platforms let people take part at times and in formats that suit them, and help planners spot concerns early. Their built-in limit is the online channel itself: residents without digital access are left out, so the comments may not represent the whole community."
       ],
@@ -6526,6 +6596,8 @@
         "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 4.8% of full container terminal facilities worldwide.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A terminal operating system plans and directs each container move from the ship to a chosen slot in the stack. Automated cranes lift the boxes, and driverless vehicles carry them between quay and yard. Sensors, computer vision and machine learning help place containers, adjust the work and predict when equipment needs maintenance.",
         "Automated terminals are for moving more containers and cutting the time ships spend at berth. Unlike manual operations, the machines can work continuously without shift changes, and the software can assign berths ahead of a ship's arrival."
       ],
@@ -6612,6 +6684,8 @@
         "caption": "Water is filtered and stored for release or reuse, which eases flooding, although an extreme storm can still saturate the system."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Green roofs, permeable pavements, rain gardens and constructed wetlands let a sponge city take in rain instead of sending it all to drains. Water soaks into these surfaces and plantings, which filter out pollutants. Some of it replenishes groundwater, and stored water can be released or reused later.",
         "The design eases flooding where hard surfaces would overwhelm ordinary drainage, and it keeps water available for dry periods. Its limit is capacity: an extreme storm can saturate the surfaces and stores."
       ],
@@ -6709,6 +6783,42 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-371"
         }
       ]
+    }
+  },
+  "compare_finding": {
+    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "line": "Visitors",
+    "since": 2023,
+    "share": false,
+    "maps": {
+      "jordan-petra": {
+        "from": 1.155,
+        "to": 0.58255
+      },
+      "italy-venice": {
+        "from": 5.664611,
+        "to": 5.858664999999999
+      },
+      "spain-barcelona": {
+        "from": 15.6,
+        "to": 16
+      },
+      "japan-kyoto": {
+        "from": 50.28,
+        "to": 62.79
+      },
+      "peru-machu-picchu": {
+        "from": 0.956,
+        "to": 1.5423499999999999
+      },
+      "cambodia-angkor": {
+        "from": 0.7980689999999999,
+        "to": 0.955131
+      },
+      "ecuador-galapagos": {
+        "from": 0.32947499999999996,
+        "to": 0.290404
+      }
     }
   }
 }
