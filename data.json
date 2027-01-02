@@ -654,7 +654,188 @@
         ]
       }
     ],
-    "links": []
+    "links": [
+      {
+        "to": "ply-ajuntament-barcelona",
+        "kind": "offered_by",
+        "from": "off-hut-2028-ban"
+      },
+      {
+        "to": "proc-hut-sunset-pgm-reform",
+        "kind": "made_with",
+        "from": "off-hut-2028-ban"
+      },
+      {
+        "to": "res-residential-housing-stock",
+        "kind": "affects",
+        "from": "off-hut-2028-ban"
+      },
+      {
+        "to": "ply-ajuntament-barcelona",
+        "kind": "offered_by",
+        "from": "off-municipal-tourist-surcharge"
+      },
+      {
+        "to": "ply-generalitat-catalunya",
+        "kind": "offered_by",
+        "from": "off-municipal-tourist-surcharge"
+      },
+      {
+        "to": "cust-overnight-visitors",
+        "kind": "affects",
+        "from": "off-municipal-tourist-surcharge"
+      },
+      {
+        "to": "cust-cruise-passengers",
+        "kind": "affects",
+        "from": "off-municipal-tourist-surcharge"
+      },
+      {
+        "to": "ply-ajuntament-barcelona",
+        "kind": "offered_by",
+        "from": "off-superilles-climate-shelters"
+      },
+      {
+        "to": "cust-barcelona-residents",
+        "kind": "serves",
+        "from": "off-superilles-climate-shelters"
+      },
+      {
+        "to": "res-eixample-urban-fabric",
+        "kind": "uses",
+        "from": "off-superilles-climate-shelters"
+      },
+      {
+        "to": "cust-metro-commuters",
+        "kind": "serves",
+        "from": "off-tmb-metro-bus-network"
+      },
+      {
+        "to": "cap-crowd-mobility-telemetry",
+        "kind": "made_with",
+        "from": "off-tmb-metro-bus-network"
+      },
+      {
+        "to": "ply-port-de-barcelona",
+        "kind": "offered_by",
+        "from": "off-port-cruise-nexigen-ops"
+      },
+      {
+        "to": "ch-moll-adossat-waterfront",
+        "kind": "sells_through",
+        "from": "off-port-cruise-nexigen-ops"
+      },
+      {
+        "to": "cust-cruise-passengers",
+        "kind": "serves",
+        "from": "off-port-cruise-nexigen-ops"
+      },
+      {
+        "to": "proc-port-terminal-consolidation",
+        "kind": "made_with",
+        "from": "off-port-cruise-nexigen-ops"
+      },
+      {
+        "to": "ply-ajuntament-barcelona",
+        "kind": "constrained_by",
+        "from": "ch-str-booking-platforms"
+      },
+      {
+        "to": "res-residential-housing-stock",
+        "kind": "uses",
+        "from": "ch-str-booking-platforms"
+      },
+      {
+        "to": "ply-aena-airports",
+        "kind": "offered_by",
+        "from": "ch-el-prat-airport"
+      },
+      {
+        "to": "ply-port-de-barcelona",
+        "kind": "offered_by",
+        "from": "ch-moll-adossat-waterfront"
+      },
+      {
+        "to": "res-sagrada-familia-park-guell",
+        "kind": "uses",
+        "from": "ch-timed-heritage-ticketing"
+      },
+      {
+        "to": "ply-ajuntament-barcelona",
+        "kind": "delivers_with",
+        "from": "cap-str-scraping-enforcement"
+      },
+      {
+        "to": "ply-aca-water-agency",
+        "kind": "delivers_with",
+        "from": "cap-desalination-water-reuse"
+      },
+      {
+        "to": "res-llobregat-desalination-era",
+        "kind": "uses",
+        "from": "cap-desalination-water-reuse"
+      },
+      {
+        "to": "res-ter-llobregat-water-basin",
+        "kind": "uses",
+        "from": "cap-desalination-water-reuse"
+      },
+      {
+        "to": "res-sagrada-familia-park-guell",
+        "kind": "uses",
+        "from": "cap-crowd-mobility-telemetry"
+      },
+      {
+        "to": "ply-ajuntament-barcelona",
+        "kind": "delivers_with",
+        "from": "proc-hut-sunset-pgm-reform"
+      },
+      {
+        "to": "ply-generalitat-catalunya",
+        "kind": "delivers_with",
+        "from": "proc-rent-cap-incasol-monitoring"
+      },
+      {
+        "to": "ply-port-de-barcelona",
+        "kind": "delivers_with",
+        "from": "proc-port-terminal-consolidation"
+      },
+      {
+        "to": "ch-moll-adossat-waterfront",
+        "kind": "affects",
+        "from": "proc-port-terminal-consolidation"
+      },
+      {
+        "to": "res-ter-llobregat-water-basin",
+        "kind": "affects",
+        "from": "ctx-mediterranean-warming-drought"
+      },
+      {
+        "to": "cust-vulnerable-heat-groups",
+        "kind": "affects",
+        "from": "ctx-mediterranean-warming-drought"
+      },
+      {
+        "to": "cust-barcelona-residents",
+        "kind": "affects",
+        "from": "ctx-housing-affordability-crisis"
+      },
+      {
+        "to": "res-residential-housing-stock",
+        "kind": "affects",
+        "from": "ctx-housing-affordability-crisis"
+      },
+      {
+        "to": "cust-barcelona-residents",
+        "kind": "affects",
+        "from": "ctx-overtourism-carrying-capacity"
+      },
+      {
+        "to": "res-llobregat-delta-ricarda",
+        "kind": "affects",
+        "from": "ctx-overtourism-carrying-capacity"
+      }
+    ]
   },
   "doc_links": [],
   "starlings_live": null,
@@ -3277,7 +3458,7 @@
       "added_at": "2026-12-26"
     }
   ],
-  "built_at": "2026-12-31T09:55:44.506Z",
+  "built_at": "2027-01-01T13:20:37.723Z",
   "implications": [
     {
       "id": "imp-001",
@@ -3711,7 +3892,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:spain-barcelona",
-    "checked_at": "2026-12-31T09:55:44.450Z",
+    "checked_at": "2027-01-01T13:20:37.674Z",
     "gaps": [
       {
         "kind": "stale_high_relevance_tech",
@@ -4344,12 +4525,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2016-05",
-          "event": "Navya's Arma driverless shuttle was sold to and used by a customer: EDF replaced a diesel bus with an Arma at the Civaux nuclear plant, and the Arma was offered for sale.",
-          "confidence": "medium",
+          "reached_on": "2014-01-06",
+          "event": "Induct launched Navia, an electric driverless shuttle, in the United States and announced it as commercially available.",
+          "confidence": "high",
           "source": {
-            "url": "https://cleantechnica.com/2016/05/16/first-autonomous-electric-vehicle-hits-the-road/",
-            "title": "First Autonomous Electric Vehicle Hits The Road"
+            "url": "https://prnewswire.com/news-releases/induct-launches-navia-the-first-100-percent-electric-self-driving-shuttle-in-the-us-238980311.html",
+            "title": "Induct launches Navia, the first 100 percent electric self-driving shuttle in the US"
           }
         }
       ],
@@ -5401,12 +5582,12 @@
         },
         {
           "level": 3,
-          "reached_on": "2011-02",
-          "event": "Yusuf, Georgakis and Nwagboso (Univ. of Wolverhampton) published an L-system plus genetic-algorithm method that generates and optimizes urban regeneration layouts (lot subdivision and building placement).",
-          "confidence": "medium",
+          "reached_on": "1999-06",
+          "event": "Richard Balling and colleagues at Brigham Young University used a genetic algorithm to generate and compare land-use and street-corridor plans for Provo, Utah, and published the work in the Journal of Urban Planning and Development.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.itcon.org/paper/2011/22",
-            "title": "Procedural lot generation for evolutionary urban layout optimization in urban regeneration decision support"
+            "url": "https://magazine.byu.edu/article/propagating-city-plans",
+            "title": "Propagating City Plans: A Genetic Approach to the Problems of Urban Growth"
           }
         },
         {
@@ -5914,134 +6095,6 @@
         }
       ]
     },
-    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
-      "level": 7,
-      "explainer": "climate-adaptive-infrastructure",
-      "explainer_text": {
-        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
-        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
-      },
-      "description": [
-        "A prototype works in real conditions.",
-        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
-        "Roof coatings use passive radiative cooling, which sends heat back to the sky, while reflective membranes and heat-absorbing phase-change materials add to the effect. Against floods, porous pavements and planted drainage channels called bioswales take in heavy rain. Floating structures and amphibious foundations let buildings rise with the water.",
-        "The aim is to keep places cool and usable through heat and flooding with less reliance on powered equipment. Sensors on bridges and levees can also track heat expansion and the washing away of soil around foundations, so repairs happen before failure."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1967",
-          "event": "Félix Trombe hypothesized passive daytime radiative cooling through the atmospheric infrared window.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Passive_daytime_radiative_cooling",
-            "title": "Passive daytime radiative cooling"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1967-03-21",
-          "event": "Felix Trombe's patent (filed 1965-10-14) describes radiating devices for air conditioning of buildings, with roof-mounted and north-side radiators.",
-          "confidence": "low",
-          "source": {
-            "url": "https://patents.google.com/patent/US3310102A/en",
-            "title": "Devices for lowering the temperature of a body by heat radiation therefrom (US 3,310,102)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1972",
-          "event": "Franklin Institute Research Laboratories, for the US EPA, reported lab tests of porous asphalt concrete for urban runoff control.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://agris.fao.org/search/en/records/65dde83d4c5aef494fd708a7",
-            "title": "Investigation of porous pavements for urban runoff control"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1980-11",
-          "event": "Lawrence Berkeley Laboratory built a radiative cooling test facility and tested two prototype radiator surfaces (aluminized PVF and white paint under polyethylene windscreens).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/6541558",
-            "title": "Radiative cooling test facility and performance evaluation of 4-MIL aluminized polyvinyl fluoride and white-paint surfaces"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1991",
-          "event": "Lawrence Berkeley Laboratory began monitoring high-albedo roof coatings on one house and two school bungalows in Sacramento (summers 1991 and 1992), measuring cooling energy and peak power savings.",
-          "confidence": "high",
-          "source": {
-            "url": "https://eta-publications.lbl.gov/bibcite/export/bibtex/bibcite_reference/25693",
-            "title": "Peak power and cooling energy savings of high-albedo roofs (Energy and Buildings 25, 1997)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2007",
-          "event": "The Buoyant Foundation Project's first amphibious retrofit prototype, a shotgun-style house in New Orleans, floated in a flood test with water pumped from the nearby river.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.greenmatters.com/home/2018/01/04/ML8rn/engineers-have-developed-a-system-to-make-houses-float-during-flooding",
-            "title": "Engineers Have Developed a System to Make Houses Float During Flooding"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2019-12",
-          "event": "Grocery Outlet installed SkyCool radiative cooling panels on its Stockton, California store roof (Lime Energy financed); refrigeration energy use fell 15%. SkyCool had signed several paying California customers from 2017 to 2019.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.popsci.com/science/modern-air-conditioning-obsolete/",
-            "title": "This California company wants to make modern AC obsolete"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "New practices and technologies are helping us plan for future climate change and crises.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-500"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are integrating floating infrastructure, climate-adaptive transit, and resource-efficient developments to enhance resilience and sustainability.",
-          "verdict": null,
-          "about": {
-            "title": "Hybrid Urban Systems",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-369"
-        },
-        {
-          "year": 2025,
-          "statement": "Cities are deploying AI, ecological modeling, and green infrastructure to mitigate rising urban temperatures and enhance climate resilience.",
-          "verdict": null,
-          "about": {
-            "title": "Cooling & Green Infrastructure",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-370"
-        },
-        {
-          "year": 2025,
-          "statement": "The rise of resilient design in response to climate change, disease, and humanitarian disasters is transforming the built environment.",
-          "verdict": null,
-          "about": {
-            "title": "Resilient Design",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-501"
-        }
-      ]
-    },
     "tech:crowd-flow-monitoring-5d7e6c4c-cf68-5e5e-adeb-382cc7454472": {
       "level": 9,
       "description": [
@@ -6049,6 +6102,38 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Crowd flow monitoring takes readings from sensors placed around a station, street or site. Cameras count heads or estimate how densely people stand. Lidar measures distances with laser pulses and builds a three-dimensional picture without faces, while radio receivers pick up signals from nearby phones. Software turns these readings into live maps, alerts and short forecasts.",
         "Operators use it mainly to spot dangerous crowding, such as an overfull platform, before it leads to a crush. Radio-based counting has a built-in blind spot: it sees devices, not people."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1987-10-02",
+          "event": "Mitsubishi Electric filed a Japanese patent application, later granted as US 4,924,416, for detecting how crowded an elevator hall is from television camera images.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4924416A/en",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-11-15",
+          "event": "London Luton Airport chose Xovis, after competitive bidding, to supply 3D sensors and software that track passengers anonymously at its checkpoints.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.aviationpros.com/airport-business/security-safety-compliance/press-release/12381348/xovis-ag-london-luton-airport-chooses-xovis",
+            "title": "London Luton Airport Chooses Xovis"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019-01-30",
+          "event": "A market report announcement listed many vendors of crowd analytics, including NEC, Nokia, Sightcorp, AGT International, CrowdVision and iOmniscient.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://prnewswire.com/news-releases/global-crowd-analytics-market-2018-2019--forecast-2024---key-players-are-nec-nokia--sightcorp-300786615.html",
+            "title": "Global Crowd Analytics Market 2018-2019 & Forecast to 2024"
+          }
+        }
       ]
     },
     "tech:cultural-heritage-preservation-e2223d7b-d184-44de-9eca-9b3709ba2c53": {
@@ -6079,16 +6164,6 @@
           "level": 2,
           "reached_on": "1860",
           "event": "Meydenbauer wrote a memorandum to the Prussian state conservator von Quast formulating the first basic ideas of photogrammetry for documenting monuments.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
-            "title": "Messbildverfahren (Meydenbauer)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1867",
-          "event": "First tests of Meydenbauer's purpose-built measuring camera on a town church and terrain in Freyburg an der Unstrut.",
           "confidence": "medium",
           "source": {
             "url": "https://www.uni-marburg.de/de/fotomarburg/histfoto/gliederung/messbilder/messbildverfahren",
@@ -6676,6 +6751,13 @@
         }
       ]
     },
+    "tech:climate-adaptive-infrastructure-3b32ed53-f7ec-4bd5-a1e4-5f18d39f7434": {
+      "explainer": "climate-adaptive-infrastructure",
+      "explainer_text": {
+        "headline": "A passive roof coating sends heat back to the sky, so a building cools without external power.",
+        "caption": "Combined with phase-change materials and reflective membranes, such coatings can lower building and street temperatures by up to 10°C."
+      }
+    },
     "tech:sponge-city-6a538679-f3d1-46ee-af55-c6c344401826": {
       "level": 8,
       "explainer": "sponge-city",
@@ -6786,38 +6868,30 @@
     }
   },
   "compare_finding": {
-    "text": "Venice, Barcelona, Kyoto, Machu Picchu and Angkor receive more visitors than in 2023, Petra and Galápagos fewer.",
+    "text": "Petra receives 49% fewer visitors than in 2019, Kyoto 17% more.",
     "line": "Visitors",
-    "since": 2023,
+    "since": 2019,
     "share": false,
     "maps": {
       "jordan-petra": {
-        "from": 1.155,
+        "from": 1.135,
         "to": 0.58255
       },
       "italy-venice": {
-        "from": 5.664611,
+        "from": 5.523283,
         "to": 5.858664999999999
       },
       "spain-barcelona": {
-        "from": 15.6,
+        "from": 16.1,
         "to": 16
       },
       "japan-kyoto": {
-        "from": 50.28,
+        "from": 53.52,
         "to": 62.79
       },
       "peru-machu-picchu": {
-        "from": 0.956,
+        "from": 1.585262,
         "to": 1.5423499999999999
-      },
-      "cambodia-angkor": {
-        "from": 0.7980689999999999,
-        "to": 0.955131
-      },
-      "ecuador-galapagos": {
-        "from": 0.32947499999999996,
-        "to": 0.290404
       }
     }
   }
